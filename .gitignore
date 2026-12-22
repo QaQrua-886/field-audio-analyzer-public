@@ -1,0 +1,26 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+# 私钥等本机文件，不入库
+ssh/
+.venv-ml/
+__pycache__/
+tools/train/data/
+tools/train/runs/
+/训练库/
+/交付/
+
+*.wav
+*.WAV
+*.faproj.zip
+*.onnx
+*.pt
+*.npz
+*.jks
+*.keystore
+.env
